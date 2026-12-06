@@ -1,0 +1,24 @@
+{
+  "name": "duosave-backend",
+  "version": "1.0.0",
+  "description": "Backend API untuk aplikasi DuoSave",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
